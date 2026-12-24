@@ -150,7 +150,15 @@ const visualPhotoPool=[
 "photo-1518837695005-2083093ee35b","photo-1470252649378-9c29740c9fa8","photo-1464822759023-fed622ff2c3b","photo-1500534314209-a25dfc8a59b7",
 "photo-1511497584788-876760111969","photo-1470071459604-3b5ec3a7fe05","photo-1490730141103-6cac27aaab94","photo-1473448912268-2022ce9509d8"
 ];
-const visualQs=prompts.map((q,i)=>({q,visual:true,photos:[0,1,2,3].map(j=>`https://images.unsplash.com/${visualPhotoPool[(i*4+j)%visualPhotoPool.length]}?auto=format&fit=crop&w=700&h=520&q=80`)}));
+// Duas imagens extras garantem fotografia também nas alternativas E e F.
+const visualExtraPhotos=[
+ "photo-1521737711867-e3b97375f902", // equipe trabalhando e organizando uma atividade
+ "photo-1529156069898-49953e39b3ac"  // amigos reunidos, apoio e encorajamento
+];
+const visualQs=prompts.map((q,i)=>({q,visual:true,photos:[0,1,2,3,4,5].map(j=>{
+ const id=j<4?visualPhotoPool[(i*4+j)%visualPhotoPool.length]:visualExtraPhotos[j-4];
+ return `https://images.unsplash.com/${id}?auto=format&fit=crop&w=700&h=520&q=80`;
+})}));
 const traditionalQs=traditional.map(q=>({q,visual:false}));
 const all=[];
 for(let i=0;i<30;i++){
