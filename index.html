@@ -4,230 +4,221 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#071426">
-<title>Desperte seu Propósito</title>
+<title>Desperte Seu Propósito</title>
 <style>
-:root{--navy:#071426;--panel:#102746;--gold:#d8b45f;--ink:#f5f1e8;--muted:#b9c5d5;--line:#52647b}
+:root{--navy:#071426;--panel:#102746;--panel2:#153456;--gold:#d8b45a;--cream:#f4f0e6;--muted:#b8c5d6;--line:rgba(216,180,90,.25)}
 *{box-sizing:border-box}
-body{margin:0;background:linear-gradient(145deg,#071426,#0c2039);color:var(--ink);font-family:Arial,sans-serif;min-height:100vh;padding:22px}
-main{max-width:760px;margin:30px auto}
-.card{background:linear-gradient(145deg,#102746,#0a1a30);border:1px solid #b99a55;border-radius:24px;padding:clamp(22px,5vw,42px);box-shadow:0 18px 50px #0005}
-.brand{text-align:center;color:var(--gold);letter-spacing:3px;font-size:13px;margin-bottom:24px}
-h1,h2{color:var(--gold);text-align:center;line-height:1.2}
-h1{font-size:clamp(30px,7vw,46px);margin:14px 0}
-h2{font-size:clamp(25px,5vw,34px)}
-p{line-height:1.65;color:#d5deea}
+body{margin:0;background:radial-gradient(circle at top,#17375a 0,#071426 55%,#050d19 100%);color:var(--cream);font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+main{width:min(760px,100%);margin:0 auto;padding:22px 16px 48px}
+.brand{text-align:center;padding:16px 8px 24px}
+.brand-mark{width:54px;height:54px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;color:var(--gold);font-size:25px}
+.eyebrow{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:11px;font-weight:bold}
+h1{font-family:Georgia,serif;color:var(--gold);font-size:clamp(31px,7vw,46px);line-height:1.08;margin:10px 0}
+.subtitle{color:var(--muted);line-height:1.6;max-width:560px;margin:0 auto}
+.card{background:linear-gradient(145deg,rgba(21,52,86,.96),rgba(12,31,54,.98));border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 18px 45px rgba(0,0,0,.22)}
 .center{text-align:center}
-button{border:0;border-radius:12px;padding:15px 20px;font-size:16px;font-weight:700;cursor:pointer}
-.primary{background:var(--gold);color:#071426;width:100%;margin-top:18px}
-.secondary{background:#263e5b;color:white;border:1px solid #71839a}
-.progress{height:9px;background:#263b55;border-radius:20px;overflow:hidden;margin:20px 0}
-.progress span{display:block;height:100%;background:var(--gold);width:0}
-.meta{color:var(--gold);font-size:14px;margin:10px 0}
-.prompt{font-size:clamp(22px,4vw,29px);line-height:1.4;color:#fff}
-.scene{width:100%;height:230px;object-fit:cover;border-radius:16px;border:1px solid #71839a;margin:12px 0}
-.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
-.option{background:#0b1d34;border:1px solid #63758d;color:#f6f4ee;text-align:left;min-height:95px;display:flex;align-items:center;gap:12px}
-.option.selected{border:2px solid var(--gold);background:#193653}
-.option img{width:100%;height:142px;object-fit:cover;border-radius:9px;display:block;margin-bottom:9px}.option .caption{display:block;line-height:1.35}.option.visual-option{display:block;padding:9px;min-height:0}.option.visual-option .letter{display:inline-block;margin:2px 5px 0 2px}
-.letter{color:var(--gold);font-weight:800;margin-right:5px}
-.note{font-size:13px;color:var(--muted);text-align:center;margin-top:20px}
-.actions{display:flex;gap:10px;margin-top:20px}
-.actions button{flex:1}
-.report{background:#fff;color:#17202c;border-radius:14px;padding:26px;margin-top:20px}
-.report h2,.report h3{color:#142b48;text-align:left}
-.report p,.report li{color:#263445}
-.report .goldline{border-top:3px solid #c5a04d;margin:18px 0}
-.hidden{display:none}
-.small{font-size:13px;color:var(--muted)}
-@media(max-width:520px){body{padding:12px}.options{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.option{min-height:80px}.option img{height:112px}.actions{flex-direction:column}}
-
-@media print{
- @page{size:A4;margin:12mm}
- body{background:#fff!important;color:#111!important;padding:0!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
- main{max-width:none;margin:0}
- #intro,#quiz{display:none!important}
- #result{display:block!important;margin:0!important;padding:0!important}
- .report{display:block!important;margin:0!important;border:0!important;border-radius:0!important;padding:0!important;box-shadow:none!important}
- .report h2,.report h3{color:#142b48!important;break-after:avoid}
- .report p,.report li{color:#222!important}
- .report h3{margin-top:18px}
- .no-print{display:none!important}
-}
+h2{font-family:Georgia,serif;color:var(--gold);font-size:27px;margin:0 0 12px}
+p{line-height:1.65}
+.muted{color:var(--muted)}
+button{font:inherit;cursor:pointer}
+.primary,.secondary{border:0;border-radius:12px;padding:14px 20px;font-weight:bold;min-height:48px}
+.primary{background:var(--gold);color:#172235}
+.primary:disabled{opacity:.45;cursor:not-allowed}
+.secondary{background:transparent;border:1px solid var(--line);color:var(--cream)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+.progress-wrap{height:7px;background:#263e5b;border-radius:10px;overflow:hidden;margin:0 0 18px}
+.progress{height:100%;background:linear-gradient(90deg,#b58d3c,var(--gold));width:0;transition:width .2s}
+.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:9px}
+.question{font-family:Georgia,serif;font-size:clamp(21px,5vw,28px);line-height:1.35;margin:10px 0 20px}
+.options{display:grid;gap:10px}
+.option{width:100%;text-align:left;background:rgba(255,255,255,.045);border:1px solid rgba(216,180,90,.22);color:var(--cream);border-radius:13px;padding:15px;line-height:1.45;transition:.15s}
+.option:hover,.option.selected{border-color:var(--gold);background:rgba(216,180,90,.13)}
+.option.selected:before{content:"✓ ";color:var(--gold);font-weight:bold}
+.note{font-size:12px;color:var(--muted);margin-top:16px}
+.result-score{font-size:13px;color:var(--muted);margin:6px 0 18px}
+.profile{border-top:1px solid var(--line);padding:16px 0}
+.profile h3{color:var(--gold);margin:0 0 8px;font-family:Georgia,serif;font-size:21px}
+.profile p{margin:7px 0}
+.plan li{margin:9px 0;line-height:1.5}
+.hidden{display:none!important}
+.small{font-size:12px;color:var(--muted)}
+@media print{body{background:white;color:#172235}.card{background:white;color:#172235;box-shadow:none;border:1px solid #bbb}.muted,.small,.result-score{color:#444}.brand-mark{color:#8b6b25;border-color:#8b6b25}h1,h2,.profile h3{color:#8b6b25}.actions,.no-print{display:none!important}main{width:100%;padding:0}.profile{break-inside:avoid}}
 </style>
 </head>
 <body>
 <main>
-<section class="card" id="intro">
-<div class="brand">✦ UMA JORNADA DE AUTOCONHECIMENTO</div>
-<h1>Desperte seu Propósito</h1>
-<p class="center">Descubra tendências de serviço, fortaleça sua caminhada com Deus e encontre novas formas de colocar seus talentos a serviço de outras vidas.</p>
-<p class="center">Responda com sinceridade. Não existem respostas certas ou erradas.</p>
-<button class="primary" onclick="start()">Começar minha jornada</button>
-<p class="note">Uma experiência de reflexão, fé e desenvolvimento espiritual. Não substitui aconselhamento pastoral ou avaliação profissional.</p>
+<header class="brand">
+  <div class="brand-mark">✦</div>
+  <div class="eyebrow">Uma jornada de autoconhecimento cristão</div>
+  <h1>Desperte Seu Propósito</h1>
+  <p class="subtitle">Descubra tendências dos seus dons e conheça maneiras práticas de servir a Deus e às pessoas.</p>
+</header>
+
+<section id="intro" class="card center">
+  <h2>Há um propósito em sua caminhada</h2>
+  <p>Este questionário foi criado para ajudar você a refletir sobre suas inclinações, atitudes e formas de contribuir na comunidade cristã.</p>
+  <p class="muted">Responda com sinceridade. Não existem respostas certas ou erradas. Ao final, você receberá um perfil predominante e dois perfis complementares.</p>
+  <p class="note">O resultado é uma ferramenta de reflexão, não um diagnóstico espiritual nem uma confirmação definitiva de chamado. Converse, ore e amadureça essas percepções com pessoas de confiança.</p>
+  <div class="actions"><button class="primary" id="startBtn">Começar jornada</button></div>
 </section>
-<section class="card hidden" id="quiz">
-<div class="brand">DESPERTE SEU PROPÓSITO</div>
-<div class="progress"><span id="bar"></span></div>
-<div class="meta" id="counter"></div>
-<div class="prompt" id="question"></div>
-<img class="scene hidden" id="scene" alt="Imagem ilustrativa da pergunta">
-<div class="options" id="options"></div>
-<p class="note">Escolha a alternativa que mais se aproxima de você.</p>
-<div class="actions"><button class="secondary" id="back" onclick="previous()">Voltar</button><button class="secondary" id="next" onclick="next()" disabled>Continuar</button></div>
+
+<section id="quiz" class="card hidden">
+  <div class="meta"><span id="sectionName">Parte 1</span><span id="counter">Pergunta 1 de 42</span></div>
+  <div class="progress-wrap"><div class="progress" id="progress"></div></div>
+  <div class="question" id="question"></div>
+  <div class="options" id="options"></div>
+  <div class="actions">
+    <button class="secondary" id="backBtn">Voltar</button>
+    <button class="primary" id="nextBtn" disabled>Continuar</button>
+  </div>
+  <p class="note">Escolha a alternativa que mais se aproxima de como você costuma agir.</p>
 </section>
-<section id="result" class="hidden">
-<div class="report" id="report"></div>
-<div class="actions no-print"><button class="primary" onclick="window.print()">Imprimir / Salvar em PDF</button><button class="secondary" onclick="location.reload()">Refazer teste</button></div>
+
+<section id="result" class="card hidden">
+  <div class="center">
+    <div class="eyebrow">Seu resultado</div>
+    <h2 id="resultTitle">Seu perfil</h2>
+    <p class="muted" id="resultIntro"></p>
+    <div class="result-score" id="scoreLine"></div>
+  </div>
+  <div id="profiles"></div>
+  <div class="profile">
+    <h3>Um plano de 7 dias</h3>
+    <ol class="plan" id="plan"></ol>
+  </div>
+  <p class="note">Lembre-se: dons e formas de servir amadurecem com o tempo. Use este resultado como ponto de partida para oração, prática e conversa com sua comunidade de fé.</p>
+  <div class="actions no-print">
+    <button class="primary" onclick="window.print()">Imprimir / salvar em PDF</button>
+    <button class="secondary" id="restartBtn">Refazer teste</button>
+  </div>
 </section>
 </main>
 <script>
-const profiles={
-I:{name:"O Intercessor",desc:"Uma vida que encontra na oração uma forma de servir.",strength:"perseverança, sensibilidade, fé e disposição para servir",challenge:"não assumir os problemas de todos, descansar e transformar oração também em atitudes práticas",people:"Ana (1 Samuel 1), Daniel (Daniel 6) e Moisés (Êxodo 17)",verses:"1 Tessalonicenses 5:17; Tiago 5:16; Jeremias 33:3",plan:["Mateus 6:6","Josué 24:15","Romanos 12:12","Gálatas 6:2","Salmos 46:10","1 Timóteo 2:1","Filipenses 4:6"]},
-C:{name:"O Cuidador",desc:"Uma vida que demonstra o amor de Deus por meio do cuidado e do serviço.",strength:"compaixão, serviço, acolhimento e sensibilidade",challenge:"estabelecer limites, cuidar de si e lembrar que não precisa resolver tudo",people:"O Bom Samaritano (Lucas 10:25–37), Rute e Dorcas (Atos 9:36–42)",verses:"Mateus 22:39; Gálatas 6:2; Gálatas 5:13",plan:["Mateus 22:39","Lucas 10:33–34","João 13:14–15","1 Timóteo 5:8","Provérbios 19:17","Marcos 6:31","Colossenses 3:23"]},
-M:{name:"O Mestre",desc:"Uma vida que encontra na Palavra conhecimento, sabedoria e direção para ensinar.",strength:"conhecimento, comunicação, sabedoria e edificação",challenge:"ensinar com humildade, ouvir e viver aquilo que aprende",people:"Jesus (Mateus 5–7), Esdras (Esdras 7:10) e Apolo (Atos 18:24–28)",verses:"2 Pedro 3:18; Provérbios 9:9; 2 Timóteo 2:15",plan:["Salmos 119:105","Tiago 1:5","2 Timóteo 2:15","Tiago 1:22","Colossenses 3:16","Tiago 1:19","2 Timóteo 2:2"]},
-E:{name:"O Evangelista",desc:"Uma vida que encontra alegria em compartilhar Jesus e levar esperança.",strength:"paixão pelo Evangelho, comunicação, conexão com pessoas e esperança",challenge:"respeitar o tempo das pessoas, ouvir antes de falar e anunciar com amor",people:"Jesus e a mulher samaritana (João 4), Filipe (Atos 8) e Paulo (Atos 17)",verses:"Marcos 16:15; Romanos 10:15; 1 Pedro 3:15",plan:["João 3:16","Marcos 5:19","1 Timóteo 2:1","1 Pedro 3:15","Tiago 1:19","Romanos 15:13","Mateus 5:16"]},
-L:{name:"O Líder",desc:"Uma vida que encontra na responsabilidade e no serviço uma oportunidade de conduzir.",strength:"visão, iniciativa, responsabilidade e direção",challenge:"ouvir opiniões, delegar, reconhecer erros e liderar sem controlar tudo",people:"Jesus (João 13:1–17), Moisés (Êxodo 3–18) e Neemias",verses:"Mateus 20:26; Eclesiastes 9:10; 1 Pedro 5:5",plan:["João 13:14–15","Provérbios 3:5–6","Filipenses 2:3–4","Tiago 1:19","Êxodo 18:21–23","Josué 1:9","1 Coríntios 16:14"]},
-F:{name:"O Encorajador",desc:"Uma vida que fortalece corações, renova esperanças e ajuda pessoas a não desistirem.",strength:"esperança, acolhimento, motivação e palavras que fortalecem",challenge:"não assumir a responsabilidade pela felicidade de todos e também receber apoio",people:"Jesus (João 14:1–3), Barnabé (Atos 4:36–37; 9:26–27) e Jônatas (1 Samuel 23:16)",verses:"1 Tessalonicenses 5:11; Salmos 23:1; Isaías 41:10",plan:["Romanos 15:13","1 Tessalonicenses 5:11","Isaías 41:10","Tiago 1:19","Mateus 5:9","Romanos 8:38–39","Filipenses 1:3"]}
+const profiles = {
+ intercessor:{name:"Intercessor",summary:"Você demonstra inclinação para buscar a Deus em oração e sustentar pessoas e situações espiritualmente.",strength:"Constância na oração, sensibilidade às necessidades e disposição para apoiar em momentos difíceis.",challenge:"Evitar carregar sozinho responsabilidades que precisam ser compartilhadas e equilibrar oração com atitudes práticas.",bible:"Ana — perseverou em oração (1 Samuel 1:10–18).",verse:"“Orai sem cessar.” — 1 Tessalonicenses 5:17",practice:"Separe momentos de oração, anote pedidos e acompanhe com carinho as pessoas por quem ora."},
+ cuidador:{name:"Cuidador",summary:"Você tende a perceber necessidades e oferecer acolhimento, ajuda e presença concreta.",strength:"Compaixão, serviço, hospitalidade e atenção às pessoas.",challenge:"Estabelecer limites saudáveis e lembrar que você também precisa de descanso e cuidado.",bible:"O bom samaritano — cuidou de quem precisava (Lucas 10:30–37).",verse:"“Levai as cargas uns dos outros.” — Gálatas 6:2",practice:"Ofereça ajuda prática a alguém, escute sem pressa e procure servir sem negligenciar seus limites."},
+ ensinador:{name:"Ensinador",summary:"Você demonstra interesse em compreender a Palavra e ajudar outras pessoas a aprender.",strength:"Estudo, clareza ao explicar, organização de ideias e compromisso com a verdade bíblica.",challenge:"Ensinar com humildade, paciência e sensibilidade, respeitando o tempo de cada pessoa.",bible:"Esdras — dedicou-se a estudar e ensinar a Lei (Esdras 7:10).",verse:"“Maneja bem a palavra da verdade.” — 2 Timóteo 2:15",practice:"Estude um texto bíblico, organize uma reflexão curta e compartilhe com alguém de maneira simples."},
+ evangelista:{name:"Evangelista",summary:"Você pode ter facilidade para conversar sobre a fé e comunicar a mensagem de esperança.",strength:"Iniciativa, comunicação, acolhimento de novas pessoas e entusiasmo ao compartilhar a fé.",challenge:"Ouvir antes de falar, respeitar processos e demonstrar o evangelho também por atitudes.",bible:"Filipe — compartilhou as boas-novas e orientou o viajante (Atos 8:26–40).",verse:"“Estai sempre preparados para responder.” — 1 Pedro 3:15",practice:"Compartilhe uma palavra de esperança com respeito e convide alguém para uma conversa ou encontro."},
+ lider:{name:"Líder servidor",summary:"Você tende a organizar pessoas e recursos, assumir responsabilidades e ajudar um grupo a avançar.",strength:"Iniciativa, visão de conjunto, organização, responsabilidade e capacidade de mobilizar.",challenge:"Delegar, ouvir opiniões diferentes e liderar pelo exemplo, sem controlar tudo.",bible:"Neemias — organizou o povo para reconstruir os muros (Neemias 2–4).",verse:"“Quem quiser tornar-se grande entre vós, será esse o que vos sirva.” — Marcos 10:43",practice:"Ajude a organizar uma pequena tarefa coletiva, distribua responsabilidades e valorize cada participante."},
+ encorajador:{name:"Encorajador",summary:"Você tende a fortalecer a fé e a esperança das pessoas por meio de palavras, presença e orientação.",strength:"Escuta, ânimo, empatia, esperança e capacidade de reconhecer potencial nos outros.",challenge:"Ser verdadeiro sem prometer soluções fáceis e também buscar apoio quando estiver desanimado.",bible:"Barnabé — ficou conhecido por encorajar e apoiar irmãos (Atos 4:36; 9:26–27).",verse:"“Encorajai-vos uns aos outros.” — 1 Tessalonicenses 5:11",practice:"Envie uma mensagem sincera de encorajamento e reconheça uma qualidade concreta em alguém."}
 };
-const keys=["I","C","M","E","L","F"];
-const photoIds=[
-"photo-1470252649378-9c29740c9fa8","photo-1500530855697-b586d89ba3ee","photo-1470770841072-f978cf4d019e","photo-1441974231531-c6227db76b6e","photo-1518837695005-2083093ee35b",
-"photo-1500534623283-312aade485b7","photo-1501785888041-af3ef285b470","photo-1511497584788-876760111969","photo-1470071459604-3b5ec3a7fe05","photo-1473448912268-2022ce9509d8",
-"photo-1500534314209-a25dfc8a59b7","photo-1464822759023-fed622ff2c3b","photo-1519681393784-d120267933ba","photo-1470252649378-9c29740c9fa8","photo-1500530855697-b586d89ba3ee",
-"photo-1518837695005-2083093ee35b","photo-1441974231531-c6227db76b6e","photo-1470770841072-f978cf4d019e","photo-1501785888041-af3ef285b470","photo-1470071459604-3b5ec3a7fe05"
+const labels = Object.keys(profiles);
+const questions = [];
+function addQuestion(section,text,choices){questions.push({section,text,choices});}
+const visual = [
+["Quando alguém próximo enfrenta uma dificuldade, qual atitude surge primeiro?",["Separar um tempo para orar por essa pessoa.","Procurar saber do que ela precisa e ajudar.","Buscar uma orientação bíblica para compartilhar.","Conversar sobre fé e esperança.","Organizar pessoas para encontrar uma solução.","Ouvir e oferecer palavras de ânimo."]],
+["Em uma reunião da igreja, em qual atividade você se imagina contribuindo?",["Intercedendo em oração.","Recebendo e acolhendo as pessoas.","Ajudando em um estudo bíblico.","Conversando com visitantes sobre a fé.","Coordenando tarefas e equipes.","Apoiando quem está desanimado."]],
+["Você percebe que alguém está isolado. O que tende a fazer?",["Orar por essa pessoa e lembrar dela durante a semana.","Aproximar-se e oferecer companhia.","Conversar sobre um ensinamento que possa ajudar.","Iniciar uma conversa sobre a esperança em Cristo.","Mobilizar alguém para integrar a pessoa ao grupo.","Demonstrar interesse e encorajá-la."]],
+["Ao ler a Bíblia, o que mais chama sua atenção?",["Momentos de oração e intimidade com Deus.","Atitudes de compaixão e serviço.","Ensinamentos e explicações da Palavra.","Relatos de pessoas alcançadas pela mensagem.","Liderança, missão e organização do povo.","Palavras de consolo e fortalecimento."]],
+["Se uma atividade da comunidade precisa acontecer, você prefere…",["Sustentar a atividade em oração.","Cuidar das necessidades das pessoas envolvidas.","Preparar conteúdo e orientar participantes.","Convidar pessoas e apresentar a proposta.","Planejar etapas e coordenar a execução.","Motivar a equipe e reconhecer esforços."]],
+["Quando um amigo perde a esperança, você costuma…",["Orar com ele e por ele.","Ajudar com algo concreto no dia a dia.","Compartilhar um princípio bíblico com cuidado.","Falar sobre a esperança que encontra em Jesus.","Ajudá-lo a organizar próximos passos.","Lembrá-lo de suas forças e de que não está só."]],
+["Qual tarefa parece mais natural para você?",["Manter uma rotina de oração.","Servir nos bastidores e cuidar de detalhes humanos.","Pesquisar e explicar um tema bíblico.","Iniciar conversas sobre Jesus.","Organizar projetos e pessoas.","Acompanhar e fortalecer alguém."]],
+["Em um grupo novo, qual contribuição você oferece mais facilmente?",["Orar pelo grupo.","Fazer as pessoas se sentirem acolhidas.","Ajudar a esclarecer dúvidas.","Compartilhar sua fé de modo respeitoso.","Ajudar o grupo a se organizar.","Perceber quem precisa de incentivo."]],
+["O que mais alegra seu coração ao servir?",["Ver pessoas buscando a Deus em oração.","Ver alguém cuidado e amparado.","Ver alguém compreender a Palavra.","Ver alguém conhecer a mensagem de Cristo.","Ver uma equipe cumprir uma missão.","Ver alguém recuperar a coragem."]],
+["Diante de um desafio coletivo, seu primeiro impulso é…",["Buscar direção de Deus em oração.","Identificar quem precisa de apoio.","Entender o problema e buscar princípios bíblicos.","Comunicar a esperança e chamar pessoas à fé.","Definir prioridades e coordenar ações.","Fortalecer a confiança do grupo."]],
+["Como você gostaria de ser lembrado na comunidade?",["Como alguém que orava com fidelidade.","Como alguém que cuidava das pessoas.","Como alguém que ensinava com responsabilidade.","Como alguém que compartilhava o evangelho.","Como alguém que servia liderando.","Como alguém que levantava os abatidos."]],
+["Quando alguém faz uma pergunta difícil sobre a fé, você tende a…",["Orar pedindo sabedoria antes de responder.","Acolher a pessoa e entender sua história.","Pesquisar e explicar com base bíblica.","Compartilhar seu testemunho e a esperança cristã.","Buscar alguém ou recursos para encaminhar bem a questão.","Ajudar a pessoa a não desistir da caminhada."]],
+["Em um evento, onde você provavelmente seria mais útil?",["Em um momento de oração.","Na recepção e no cuidado dos participantes.","Em uma oficina ou explicação bíblica.","No contato com visitantes e convidados.","Na coordenação e logística.","No apoio pessoal a quem precisar."]],
+["O que você percebe com mais facilidade nas pessoas?",["Pedidos de oração e lutas espirituais.","Necessidades práticas e emocionais.","Dúvidas e oportunidades de aprendizado.","Aberturas para conversar sobre fé.","Talentos e funções que podem ser organizados.","Desânimo e necessidade de encorajamento."]],
+["Se tivesse uma hora livre para servir, você escolheria…",["Orar por famílias e pela igreja.","Visitar ou ajudar alguém.","Preparar um estudo bíblico.","Conversar com alguém sobre Jesus.","Planejar uma ação de serviço.","Ligar para alguém e animá-lo."]],
+["Qual frase combina mais com sua maneira de servir?",["A oração também é uma forma de cuidar.","O amor se demonstra em atitudes.","A verdade precisa ser compreendida.","A esperança precisa ser compartilhada.","Uma missão avança quando servimos juntos.","Uma palavra pode renovar a coragem."]],
+["Quando uma pessoa chega pela primeira vez à igreja, você…",["Ora para que se sinta tocada por Deus.","Procura acolhê-la e ajudá-la a se localizar.","Se dispõe a explicar o que ela não entende.","Conversa sobre o que a trouxe até ali.","Ajuda a integrá-la aos grupos e atividades.","Faz questão de que ela se sinta valorizada."]],
+["Em uma fase de incerteza, o que você busca oferecer aos outros?",["Oração e confiança em Deus.","Presença e ajuda concreta.","Conselho fundamentado na Palavra.","Uma mensagem de salvação e esperança.","Direção, organização e próximos passos.","Ânimo e palavras de fortalecimento."]],
+["Qual resultado mais representa um bom dia de serviço?",["Ter intercedido com sinceridade.","Ter aliviado a carga de alguém.","Ter ajudado alguém a aprender.","Ter compartilhado a fé com amor.","Ter contribuído para uma missão avançar.","Ter levantado alguém que estava abatido."]],
+["Ao notar uma necessidade na comunidade, você…",["Coloca a situação em oração.","Vai ao encontro de quem precisa.","Procura compreender a necessidade e orientar.","Convida outras pessoas a se aproximarem de Deus.","Organiza uma resposta e reúne voluntários.","Incentiva pessoas a participarem e não desistirem."]]
 ];
-const prompts=[
-"Ao olhar para esta cena, qual ambiente mais desperta em você vontade de servir?",
-"Qual cenário combina mais com a maneira como você encontra tranquilidade?",
-"Em qual ambiente você se imagina ajudando alguém que precisa?",
-"Qual paisagem mais representa a direção que você procura?",
-"Que cena inspira você a dedicar tempo a outras pessoas?",
-"Qual lugar faz você pensar em recomeço e esperança?",
-"Qual ambiente combina com seu jeito de aprender?",
-"Qual paisagem lembra a importância de caminhar junto?",
-"Qual cenário desperta em você vontade de conversar sobre fé?",
-"Qual imagem representa melhor um momento de reflexão?",
-"Em qual lugar você se sentiria motivado a reunir pessoas?",
-"Qual paisagem representa melhor perseverança?",
-"Qual cena transmite acolhimento para você?",
-"Qual ambiente favorece seu tempo de oração?",
-"Qual imagem lembra uma oportunidade de ensinar?",
-"Qual paisagem representa um novo começo?",
-"Qual cenário faz você pensar em servir discretamente?",
-"Qual ambiente desperta sua curiosidade e vontade de aprender?",
-"Qual imagem representa esperança em tempos difíceis?",
-"Qual paisagem inspira você a continuar avançando?"
+visual.forEach((q,i)=>addQuestion("Parte 1 · Escolhas do cotidiano",q[0],q[1]));
+const traditional = [
+["Qual atividade você teria mais disposição para realizar regularmente?",["Interceder por pessoas e situações.","Ajudar e acolher quem precisa.","Estudar e ensinar a Bíblia.","Anunciar a mensagem cristã.","Coordenar um projeto de serviço.","Acompanhar e encorajar pessoas."]],
+["Quando alguém pede sua ajuda, qual contribuição costuma oferecer melhor?",["Oração e apoio espiritual.","Cuidado e ajuda prática.","Explicação e orientação bíblica.","Compartilhamento da fé e esperança.","Organização e encaminhamento.","Escuta e encorajamento."]],
+["Em qual situação você sente que pode contribuir mais?",["Em uma corrente ou reunião de oração.","Em uma ação de cuidado e assistência.","Em uma classe ou grupo de estudo.","Em uma conversa evangelística.","Em uma equipe com metas e tarefas.","Em um acompanhamento pessoal."]],
+["O que você gostaria de desenvolver mais?",["Disciplina e profundidade na oração.","Compaixão e serviço constante.","Conhecimento e comunicação bíblica.","Coragem e sensibilidade para evangelizar.","Liderança humilde e organização.","Sabedoria para aconselhar e encorajar."]],
+["Qual ambiente combina mais com seu jeito de servir?",["Um momento tranquilo de intercessão.","Um espaço de acolhimento e ajuda.","Uma sala de estudo e aprendizado.","Uma conversa aberta com pessoas.","Uma equipe colocando um plano em prática.","Uma conversa individual e acolhedora."]],
+["Quando um trabalho dá certo, o que mais valoriza?",["Saber que houve cobertura em oração.","Saber que pessoas foram cuidadas.","Saber que houve aprendizado verdadeiro.","Saber que a mensagem alcançou alguém.","Saber que a equipe avançou unida.","Saber que alguém foi fortalecido."]],
+["Qual responsabilidade você assumiria com mais naturalidade?",["Organizar uma escala de oração.","Acompanhar pessoas em necessidade.","Preparar uma reflexão bíblica.","Convidar pessoas para conhecer a fé.","Coordenar voluntários e recursos.","Acompanhar alguém em uma fase difícil."]],
+["Como você reage quando alguém está começando na fé?",["Ora para que cresça espiritualmente.","Oferece acolhimento e companhia.","Ajuda a compreender os fundamentos bíblicos.","Compartilha a mensagem com clareza.","Ajuda a conectar a pessoa à comunidade.","Incentiva cada pequeno passo."]],
+["Qual habilidade as pessoas mais procuram em você?",["Apoio em oração.","Ajuda e cuidado.","Explicações e conhecimento.","Conversas sobre fé.","Organização e direção.","Conselhos e palavras de ânimo."]],
+["O que mais deseja ver crescer na igreja?",["Uma vida de oração mais profunda.","Uma comunidade que cuida uns dos outros.","Amor pela Palavra e aprendizado.","Mais pessoas conhecendo Jesus.","Serviço organizado e unido.","Pessoas fortalecidas na fé."]]
 ];
-const traditional=[
-"Quando alguém compartilha uma dificuldade, qual costuma ser sua primeira reação?",
-"Diante de uma decisão importante, o que você tende a fazer primeiro?",
-"Qual atividade costuma trazer maior satisfação ao seu coração?",
-"Como você prefere contribuir quando está em um grupo?",
-"Qual desafio você mais gostaria de ajudar outras pessoas a superar?",
-"Quando aprende algo importante, o que sente vontade de fazer?",
-"Em uma situação de conflito, qual atitude costuma tomar?",
-"Qual responsabilidade você assume com mais naturalidade?",
-"O que mais desperta seu interesse em uma conversa?",
-"Quando alguém está desanimado, como costuma agir?"
+traditional.forEach(q=>addQuestion("Parte 2 · Preferências de serviço",q[0],q[1]));
+const complementary = [
+["Em uma semana corrida, qual atitude você tenta preservar?",["Meu tempo de oração.","Um gesto de cuidado com alguém.","A leitura e o estudo bíblico.","Uma oportunidade de falar da fé.","O compromisso com uma tarefa coletiva.","Uma palavra de apoio a alguém."]],
+["Se recebesse um convite para servir, o que perguntaria primeiro?",["Como posso orar por essa missão?","Quem precisa de cuidado?","Que conteúdo devo estudar ou ensinar?","Com quem poderemos compartilhar a mensagem?","Qual é o objetivo e como vamos organizar?","Quem precisa de incentivo nessa equipe?"]],
+["Qual situação mais desperta sua compaixão?",["Pessoas sem apoio espiritual.","Pessoas sem acolhimento ou ajuda.","Pessoas sem orientação e conhecimento.","Pessoas sem esperança na fé.","Comunidades sem organização para agir.","Pessoas que perderam a coragem."]],
+["Quando precisa aprender algo novo, você prefere…",["Orar e buscar direção de Deus.","Aprender na prática ajudando alguém.","Estudar, pesquisar e fazer anotações.","Conversar e compartilhar com outras pessoas.","Montar um plano e aprender fazendo.","Trocar experiências e ouvir histórias."]],
+["Qual destas contribuições você faria mesmo sem receber reconhecimento?",["Orar em secreto.","Servir e cuidar nos bastidores.","Preparar um ensino com dedicação.","Compartilhar a fé com alguém.","Organizar o trabalho para todos avançarem.","Encorajar alguém em particular."]],
+["Ao trabalhar em equipe, você costuma…",["Lembrar o grupo de orar.","Perceber quem está sobrecarregado.","Contribuir com ideias e explicações.","Aproximar pessoas e comunicar a visão.","Distribuir tarefas e acompanhar resultados.","Manter o ânimo e a união."]],
+["O que faz você sentir que uma conversa foi importante?",["Poder orar junto com a pessoa.","Saber que ela se sentiu acolhida.","Ajudá-la a compreender algo.","Compartilhar uma esperança verdadeira.","Ajudá-la a encontrar um próximo passo.","Perceber que ela saiu mais fortalecida."]],
+["Qual aspecto do serviço cristão mais deseja praticar?",["Dependência de Deus em oração.","Amor demonstrado em cuidado.","Fidelidade ao ensino bíblico.","Coragem para testemunhar.","Responsabilidade e serviço em equipe.","Palavras que edificam."]],
+["Se alguém discordar de você, qual postura procura adotar?",["Orar e responder com serenidade.","Ouvir e preservar o respeito.","Examinar a questão com base na Palavra.","Manter aberta a conversa sobre a fé.","Buscar entendimento e uma solução conjunta.","Evitar ferir e procurar edificar."]],
+["Que tipo de fruto gostaria de ver no próximo mês?",["Mais constância na oração.","Mais pessoas cuidadas e acolhidas.","Mais crescimento no conhecimento bíblico.","Mais conversas de fé com amor.","Mais pessoas servindo em unidade.","Mais pessoas renovadas em esperança."]],
+["Quando percebe um talento em outra pessoa, você tende a…",["Orar para que ela amadureça esse dom.","Apoiá-la para que tenha oportunidade.","Ajudá-la a desenvolver conhecimento.","Incentivá-la a compartilhar sua fé.","Conectá-la a uma tarefa ou equipe.","Reconhecer seu potencial e encorajá-la."]],
+["Qual frase você gostaria de colocar em prática?",["Buscar a Deus antes de agir.","Amar também por meio de atitudes.","Aprender para servir melhor.","Compartilhar esperança com respeito.","Liderar servindo e cooperando.","Edificar pessoas com palavras e presença."]]
 ];
-const optionsByKey={
-I:["Orar e buscar direção em Deus","Acolher e oferecer ajuda prática","Estudar o assunto e compreender melhor","Compartilhar uma palavra de fé","Organizar pessoas e próximos passos","Transmitir esperança e ânimo"],
-C:["Interceder pela pessoa","Acolher, ouvir e cuidar","Orientar com conhecimento","Compartilhar uma mensagem de esperança","Mobilizar ajuda e soluções","Encorajar para que não desista"],
-M:["Buscar fundamento bíblico em oração","Perceber necessidades e cuidar","Pesquisar, aprender e explicar","Falar sobre Jesus com clareza","Estruturar um plano de ação","Ajudar a pessoa a enxergar possibilidades"],
-E:["Orar pela oportunidade","Demonstrar amor em atitudes","Preparar uma explicação clara","Compartilhar o Evangelho e testemunho","Conectar pessoas e organizar a ação","Levar uma palavra de encorajamento"],
-L:["Buscar direção em oração","Cuidar de quem precisa","Compreender os fatos e orientar","Inspirar pessoas com uma visão","Assumir responsabilidade e coordenar","Fortalecer a equipe e reconhecer esforços"],
-F:["Orar e confiar em Deus","Oferecer presença e acolhimento","Compartilhar uma reflexão útil","Apontar a esperança em Cristo","Ajudar o grupo a seguir em frente","Animar e fortalecer quem está abatido"]
-};
-const visualPhotoPool=[
-"photo-1470252649378-9c29740c9fa8","photo-1500530855697-b586d89ba3ee","photo-1470770841072-f978cf4d019e","photo-1441974231531-c6227db76b6e",
-"photo-1518837695005-2083093ee35b","photo-1500534623283-312aade485b7","photo-1501785888041-af3ef2852c3b","photo-1511497584788-876760111969",
-"photo-1470071459604-3b5ec3a7fe05","photo-1473448912268-2022ce9509d8","photo-1500534314209-a25dfc8a59b7","photo-1464822759023-fed622ff2c3b",
-"photo-1519681393784-d120267933ba","photo-1500534623283-312aade485b7","photo-1518837695005-2083093ee35b","photo-1441974231531-c6227db76b6e",
-"photo-1500530855697-b586d89ba3ee","photo-1470770841072-f978cf4d019e","photo-1501785888041-af3ef2852c3b","photo-1470071459604-3b5ec3a7fe05",
-"photo-1490730141103-6cac27aaab94","photo-1470252649378-9c29740c9fa8","photo-1500534314209-a25dfc8a59b7","photo-1511497584788-876760111969",
-"photo-1519681393784-d120267933ba","photo-1464822759023-fed622ff2c3b","photo-1473448912268-2022ce9509d8","photo-1441974231531-c6227db76b6e",
-"photo-1501785888041-af3ef2852c3b","photo-1490730141103-6cac27aaab94","photo-1470770841072-f978cf4d019e","photo-1500530855697-b586d89ba3ee",
-"photo-1518837695005-2083093ee35b","photo-1470252649378-9c29740c9fa8","photo-1464822759023-fed622ff2c3b","photo-1500534314209-a25dfc8a59b7",
-"photo-1511497584788-876760111969","photo-1470071459604-3b5ec3a7fe05","photo-1490730141103-6cac27aaab94","photo-1473448912268-2022ce9509d8"
-];
-// Duas imagens extras garantem fotografia também nas alternativas E e F.
-const visualExtraPhotos=[
- "photo-1521737711867-e3b97375f902", // equipe trabalhando e organizando uma atividade
- "photo-1529156069898-49953e39b3ac"  // amigos reunidos, apoio e encorajamento
-];
-const visualQs=prompts.map((q,i)=>({q,visual:true,photos:[0,1,2,3,4,5].map(j=>{
- const id=j<4?visualPhotoPool[(i*4+j)%visualPhotoPool.length]:visualExtraPhotos[j-4];
- return `https://images.unsplash.com/${id}?auto=format&fit=crop&w=700&h=520&q=80`;
-})}));
-const traditionalQs=traditional.map(q=>({q,visual:false}));
-const all=[];
-for(let i=0;i<30;i++){
- if(i<20) all.push(visualQs[i]);
- if(i<10) all.push(traditionalQs[i]);
-}
-const extraQs=[
-"Em qual atividade você sente que pode ser mais útil?",
-"Quando alguém pede sua ajuda, qual pedido você atende com mais disposição?",
-"Qual ambiente mais favorece sua contribuição?",
-"O que você percebe primeiro em uma situação difícil?",
-"Qual resultado mais alegra seu coração?",
-"Como você reage quando há muitas tarefas?",
-"Qual tema você gostaria de aprofundar?",
-"Quando alguém está desanimado, sua primeira atitude é...",
-"Qual prática você deseja cultivar mais?",
-"Em uma equipe, qual papel você gostaria de assumir?",
-"O que mais gostaria que as pessoas encontrassem ao seu lado?",
-"Qual compromisso parece mais significativo para sua caminhada?"
-];
-extraQs.forEach(q=>all.push({q,visual:false,extra:true}));
-let idx=0,answers=Array(all.length).fill(null);
-function start(){document.getElementById("intro").classList.add("hidden");document.getElementById("quiz").classList.remove("hidden");render()}
+complementary.forEach(q=>addQuestion("Parte 3 · Reflexão complementar",q[0],q[1]));
+
+let current=0, answers=Array(questions.length).fill(null);
+const $=id=>document.getElementById(id);
+$("startBtn").addEventListener("click",()=>{$("intro").classList.add("hidden");$("quiz").classList.remove("hidden");render();});
 function render(){
- const item=all[idx];document.getElementById("counter").textContent=`${idx+1} de ${all.length} · ${item.visual?"Escolha visual":item.extra?"Reflexão complementar":"Pergunta tradicional"}`;
- document.getElementById("bar").style.width=((idx)/all.length*100)+"%";
- document.getElementById("question").textContent=item.q;
- const scene=document.getElementById("scene");
- scene.classList.add("hidden");
- const box=document.getElementById("options");box.innerHTML="";
- keys.forEach((k,j)=>{
+ const q=questions[current];
+ $("sectionName").textContent=q.section;
+ $("counter").textContent=`Pergunta ${current+1} de ${questions.length}`;
+ $("progress").style.width=`${(current/questions.length)*100}%`;
+ $("question").textContent=q.text;
+ $("options").innerHTML="";
+ q.choices.forEach((choice,i)=>{
   const b=document.createElement("button");
-  b.className="option"+(answers[idx]===k?" selected":"")+(item.visual?" visual-option":"");
-  const txt=item.extra?extraMap[j]:optionsByKey[k][(idx+j)%6];
-  if(item.visual){
-   const photo=item.photos[j];
-   b.innerHTML=`<img src="${photo}" alt="Fotografia da alternativa ${String.fromCharCode(65+j)}" loading="lazy"><span class="caption"><span class="letter">${String.fromCharCode(65+j)}.</span>${txt}</span>`;
-  }else{
-   b.innerHTML=`<span class="letter">${String.fromCharCode(65+j)}.</span><span>${txt}</span>`;
-  }
-  b.onclick=()=>{answers[idx]=k;render()};box.appendChild(b);
+  b.type="button";b.className="option"+(answers[current]===i?" selected":"");
+  b.textContent=choice;
+  b.addEventListener("click",()=>{answers[current]=i;render();});
+  $("options").appendChild(b);
  });
- document.getElementById("next").disabled=answers[idx]===null;
- document.getElementById("next").textContent=idx===all.length-1?"Ver meu resultado":"Continuar";
- document.getElementById("back").disabled=idx===0;
+ $("backBtn").disabled=current===0;
+ $("nextBtn").disabled=answers[current]===null;
+ $("nextBtn").textContent=current===questions.length-1?"Ver meu resultado":"Continuar";
 }
-const extraMap=["Orar e buscar direção","Acolher e cuidar de alguém","Aprender e compartilhar conhecimento","Compartilhar a mensagem de Jesus","Organizar e conduzir uma iniciativa","Encorajar e fortalecer pessoas"];
-function next(){if(answers[idx]===null)return;if(idx<all.length-1){idx++;render()}else showResult()}
-function previous(){if(idx>0){idx--;render()}}
+$("backBtn").addEventListener("click",()=>{if(current>0){current--;render();}});
+$("nextBtn").addEventListener("click",()=>{
+ if(answers[current]===null)return;
+ if(current<questions.length-1){current++;render();}
+ else showResult();
+});
 function showResult(){
- const score={I:0,C:0,M:0,E:0,L:0,F:0};
- answers.forEach((k,i)=>score[k]+=1);
- const ranked=keys.slice().sort((a,b)=>score[b]-score[a]);
- const top=ranked[0],second=ranked[1],third=ranked[2],p=profiles[top];
- const result=document.getElementById("result"),report=document.getElementById("report");
- document.getElementById("quiz").classList.add("hidden");result.classList.remove("hidden");
- report.innerHTML=`<div class="brand" style="color:#a78335">DESPERTE SEU PROPÓSITO</div>
- <h2>Seu resultado de reflexão</h2><div class="goldline"></div>
- <h2>${p.name}</h2><p><strong>${p.desc}</strong></p>
- <h3>Seus perfis complementares</h3><p>${profiles[second].name} e ${profiles[third].name}</p>
- <h3>Características e pontos fortes</h3><p>Este perfil pode se expressar por meio de ${p.strength}.</p>
- <h3>Pontos de atenção para seu crescimento</h3><p>${p.challenge}.</p>
- <h3>Personagens bíblicos para conhecer</h3><p>${p.people}.</p>
- <h3>Versículos para meditar</h3><p>${p.verses}.</p>
- <h3>Plano espiritual de 7 dias</h3><ol>${p.plan.map((v,i)=>`<li><strong>Dia ${i+1}:</strong> ${v} — leia, reflita e registre uma atitude prática.</li>`).join("")}</ol>
- <div class="goldline"></div><h3>Distribuição das respostas</h3><ul>${ranked.map(k=>`<li>${profiles[k].name}: ${score[k]} respostas</li>`).join("")}</ul>
- <p><em>Este questionário é uma ferramenta de autoconhecimento e reflexão cristã. Não é uma avaliação psicológica validada nem determina, por si só, o chamado ou os dons espirituais de uma pessoa. Converse com pessoas maduras na fé e observe seus frutos ao longo do tempo.</em></p>
- <p class="small">Desperte seu Propósito · Relatório pessoal</p>`;
+ const scores=Object.fromEntries(labels.map(k=>[k,0]));
+ answers.forEach((a,i)=>{if(a!==null)scores[labels[a]]++;});
+ const ranked=labels.slice().sort((a,b)=>scores[b]-scores[a]);
+ const main=ranked[0], secondary=ranked.slice(1,3);
+ $("quiz").classList.add("hidden");$("result").classList.remove("hidden");
+ $("resultTitle").textContent=profiles[main].name;
+ $("resultIntro").textContent=profiles[main].summary;
+ $("scoreLine").textContent=`Pontuação: ${scores[main]} de ${questions.length} escolhas`;
+ $("profiles").innerHTML="";
+ [main,...secondary].forEach((key,index)=>{
+  const p=profiles[key],el=document.createElement("article");
+  el.className="profile";
+  const tag=index===0?"Perfil predominante":`Perfil complementar ${index}`;
+  el.innerHTML=`<div class="eyebrow">${tag}</div><h3>${p.name}</h3><p>${p.summary}</p><p><strong>Características:</strong> ${p.strength}</p><p><strong>Ponto de atenção:</strong> ${p.challenge}</p><p><strong>Referência bíblica:</strong> ${p.bible}</p><p><strong>Versículo para refletir:</strong> ${p.verse}</p><p><strong>Prática sugerida:</strong> ${p.practice}</p>`;
+  $("profiles").appendChild(el);
+ });
+ const days=[
+ "Dia 1 — Ore e peça a Deus sabedoria para reconhecer como você pode servir.",
+ "Dia 2 — Leia a referência bíblica do seu perfil predominante e anote o que aprendeu.",
+ "Dia 3 — Converse com alguém maduro na fé sobre suas percepções e seus pontos fortes.",
+ "Dia 4 — Faça uma ação simples de serviço, sem buscar reconhecimento.",
+ "Dia 5 — Observe uma necessidade na sua comunidade e pense em uma forma respeitosa de ajudar.",
+ "Dia 6 — Pratique uma atitude ligada a um dos seus perfis complementares.",
+ "Dia 7 — Reflita sobre a experiência, agradeça a Deus e escolha um próximo passo realista."
+ ];
+ $("plan").innerHTML=days.map(x=>`<li>${x}</li>`).join("");
+ $("progress").style.width="100%";
+ window.scrollTo({top:0,behavior:"smooth"});
 }
+$("restartBtn").addEventListener("click",()=>{
+ current=0;answers=Array(questions.length).fill(null);
+ $("result").classList.add("hidden");$("intro").classList.remove("hidden");
+ window.scrollTo({top:0,behavior:"smooth"});
+});
 </script>
 </body>
 </html>
