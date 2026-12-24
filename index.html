@@ -42,7 +42,7 @@ button{font:inherit;cursor:pointer}
 .plan li{margin:9px 0;line-height:1.5}
 .hidden{display:none!important}
 .small{font-size:12px;color:var(--muted)}
-@media print{body{background:white;color:#172235}.card{background:white;color:#172235;box-shadow:none;border:1px solid #bbb}.muted,.small,.result-score{color:#444}.brand-mark{color:#8b6b25;border-color:#8b6b25}h1,h2,.profile h3{color:#8b6b25}.actions,.no-print{display:none!important}main{width:100%;padding:0}.profile{break-inside:avoid}}
+@media print{@page{size:auto;margin:14mm}body{background:white!important;color:#172235!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card{background:white;color:#172235;box-shadow:none;border:1px solid #bbb}.muted,.small,.result-score{color:#444}.brand-mark{color:#8b6b25;border-color:#8b6b25}h1,h2,.profile h3{color:#8b6b25}.actions,.no-print{display:none!important}main{width:100%;padding:0}.profile{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -88,7 +88,7 @@ button{font:inherit;cursor:pointer}
   </div>
   <p class="note">Lembre-se: dons e formas de servir amadurecem com o tempo. Use este resultado como ponto de partida para oração, prática e conversa com sua comunidade de fé.</p>
   <div class="actions no-print">
-    <button class="primary" onclick="window.print()">Imprimir / salvar em PDF</button>
+    <button class="primary" id="pdfBtn" type="button">Salvar meu resultado em PDF</button>
     <button class="secondary" id="restartBtn">Refazer teste</button>
   </div>
 </section>
@@ -214,6 +214,7 @@ function showResult(){
  $("progress").style.width="100%";
  window.scrollTo({top:0,behavior:"smooth"});
 }
+$("pdfBtn").addEventListener("click",()=>{ window.print(); });
 $("restartBtn").addEventListener("click",()=>{
  current=0;answers=Array(questions.length).fill(null);
  $("result").classList.add("hidden");$("intro").classList.remove("hidden");
